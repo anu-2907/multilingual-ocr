@@ -80,8 +80,8 @@ Electrical Engineering Undergraduate
 
 ### Telugu OCR Output
 
-![Telugu OCR Output](results/telugu_ocr_output.png)
+![Telugu OCR Output](results/1.telugu_ocr_output.png)
 
 ### Hindi OCR Output
 
-![Hindi OCR Output](results/hindi_ocr_output.png)
+![Hindi OCR Output](results/2.hindi_ocr_output.png)
