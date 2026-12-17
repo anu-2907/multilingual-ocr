@@ -76,4 +76,12 @@ The implementation is available in the Jupyter Notebook:
 ## Author
 
 Electrical Engineering Undergraduate
+## Sample Results
 
+### Telugu OCR Output
+
+![Telugu OCR Output](results/telugu_ocr_output.png)
+
+### Hindi OCR Output
+
+![Hindi OCR Output](results/hindi_ocr_output.png)
